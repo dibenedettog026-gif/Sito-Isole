@@ -1,0 +1,1017 @@
+* {
+    box-sizing: border-box;
+}
+
+:root {
+    --sfondo: #191a19;
+    --sfondo-evidenza: #242624;
+    --testo: #f3ede3;
+    --testo-secondario: #9e988e;
+    --accento: #d69871;
+    --linea: rgba(158, 152, 142, 0.25);
+    --bordo: rgba(158, 152, 142, 0.35);
+
+    --font-titoli: "Bodoni Moda", Georgia, serif;
+    --font-testo: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+
+    --spazio-s: 0.5rem;
+    --spazio-m: 1rem;
+    --spazio-l: 2rem;
+    --spazio-xl: 4rem;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body, h1, h2, h3, h4, h5, h6, p, ul, ol, dl, dt, dd, figure {
+    margin: 0;
+    padding: 0;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+body {
+    background-color: var(--sfondo);
+    color: var(--testo);
+    font-family: var(--font-testo);
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.colonna {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+header {
+    border-bottom: 1px solid var(--linea);
+    padding: 1.5rem var(--spazio-l);
+}
+
+header .colonna {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--spazio-l);
+}
+
+.nome-sito {
+    font-size: 0.84rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+}
+
+.nome-sito a {
+    color: var(--testo);
+    padding-bottom: 0.45rem;
+}
+
+.nome-sito a.attivo {
+    border-bottom: 2px solid var(--accento);
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+    gap: 2.5rem;
+}
+
+header nav a {
+    font-size: 0.82rem;
+    font-weight: 400;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--testo-secondario);
+    padding-bottom: 0.45rem;
+}
+
+header nav a:hover {
+    color: var(--testo);
+}
+
+header nav a.attivo {
+    color: var(--accento);
+    font-weight: 700;
+    border-bottom: 2px solid var(--accento);
+}
+
+section {
+    padding: 3rem var(--spazio-l);
+}
+
+.briciole {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--testo-secondario);
+    margin-bottom: 1.25rem;
+}
+
+.briciole a:hover {
+    color: var(--accento);
+}
+
+h1 {
+    font-family: var(--font-titoli);
+    font-weight: 400;
+    font-size: 3.75rem;
+    line-height: 1.08;
+    text-transform: uppercase;
+    letter-spacing: -0.01em;
+    margin-bottom: 1.25rem;
+}
+
+h2 {
+    font-family: var(--font-testo);
+    font-weight: 700;
+    font-size: 1.05rem;
+    line-height: 1.35;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 1.5rem;
+}
+
+h3 {
+    font-family: var(--font-testo);
+    font-weight: 700;
+    font-size: 0.96rem;
+    line-height: 1.35;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+}
+
+.apertura {
+    font-size: 1.25rem;
+    line-height: 1.5;
+    color: var(--testo);
+    max-width: 740px;
+}
+
+.riga-apertura {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: var(--spazio-l);
+}
+
+.link-accento {
+    color: var(--accento);
+    font-size: 0.85rem;
+    font-weight: 700;
+    display: inline-block;
+}
+
+.link-accento:hover {
+    text-decoration: underline;
+}
+
+.griglia-tre {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
+
+.card-isola {
+    background-color: var(--sfondo-evidenza);
+    border: 1px solid var(--linea);
+    border-top: 2px solid var(--accento);
+    padding: 1.125rem;
+    display: flex;
+    flex-direction: column;
+}
+
+.card-isola img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border: 1px solid var(--linea);
+    margin-bottom: 0.9rem;
+}
+
+.didascalia-card {
+    font-size: 0.78rem;
+    color: var(--testo-secondario);
+    margin-bottom: 0.35rem;
+}
+
+.card-isola h3 {
+    margin-bottom: 0.5rem;
+}
+
+.card-isola h3 a:hover,
+.card-tema h3 a:hover,
+.tema-paesaggi h3 a:hover,
+.box-evidenza h3 a:hover,
+.card-archivio h3 a:hover {
+    color: var(--accento);
+}
+
+.estratto {
+    font-size: 0.85rem;
+    line-height: 1.45;
+    color: var(--testo-secondario);
+}
+
+.griglia-tema {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 1.5rem;
+    align-items: stretch;
+}
+
+.tema-paesaggi img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border: 1px solid var(--linea);
+    margin-bottom: 0.85rem;
+}
+
+.tema-paesaggi h3 {
+    margin-bottom: 0.45rem;
+}
+
+.box-evidenza {
+    background-color: var(--sfondo-evidenza);
+    border: 1px solid var(--linea);
+    border-top: 2px solid var(--accento);
+    padding: 2rem 1.75rem;
+    min-height: 280px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 1.5rem;
+}
+
+.box-evidenza h3 {
+    font-size: 1.05rem;
+    margin-bottom: 0.85rem;
+}
+
+.box-evidenza p {
+    font-size: 0.94rem;
+    line-height: 1.55;
+}
+
+.occhiello-piccolo {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--testo-secondario);
+    margin-bottom: 0.75rem;
+}
+
+.con-linea {
+    padding-bottom: 0;
+}
+
+.con-linea .colonna {
+    border-bottom: 1px solid var(--linea);
+    padding-bottom: 3rem;
+}
+
+.due-colonne {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 1.5rem;
+    align-items: start;
+}
+
+.due-colonne h2 {
+    font-size: 1rem;
+    margin-bottom: 0;
+}
+
+.due-colonne .link-accento {
+    margin-top: 1.25rem;
+}
+
+.primario {
+    padding: 2.5rem var(--spazio-l) 2.75rem;
+}
+
+.primario.con-linea {
+    padding-bottom: 0;
+}
+
+.primario-griglia {
+    display: grid;
+    grid-template-columns: 5fr 7fr;
+    gap: 3rem;
+    align-items: start;
+}
+
+.primario-testo .apertura {
+    max-width: 450px;
+}
+
+.foto-primaria img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    border: 1px solid var(--linea);
+}
+
+.foto-primaria figcaption {
+    font-size: 0.78rem;
+    color: var(--testo-secondario);
+    margin-top: 0.65rem;
+}
+
+.senza-foto-grande {
+    width: 100%;
+    height: 380px;
+    background-color: var(--sfondo-evidenza);
+    border: 1px solid var(--bordo);
+    display: flex;
+    align-items: center;
+    color: var(--testo-secondario);
+    font-size: 0.88rem;
+    line-height: 1.5;
+}
+
+.in-breve {
+    border-top: 1px solid var(--linea);
+    border-bottom: 1px solid var(--linea);
+    padding: 1.5rem var(--spazio-l) 2.25rem;
+}
+
+.in-breve h2 {
+    font-size: 0.75rem;
+    letter-spacing: 0.08em;
+    margin-bottom: 1rem;
+}
+
+.dati {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+}
+
+.dati-tre {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.dati div {
+    background-color: var(--sfondo-evidenza);
+    border: 1px solid var(--linea);
+    border-top: 2px solid var(--accento);
+    padding: 1.15rem 1.25rem 1.25rem;
+}
+
+.dati dt {
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.07em;
+    color: var(--testo-secondario);
+    margin-bottom: 0.5rem;
+}
+
+.dati .valore {
+    font-family: var(--font-titoli);
+    font-size: 2.35rem;
+    line-height: 1.15;
+    color: var(--testo);
+    margin-bottom: 0.75rem;
+}
+
+.dati .valore-testo {
+    font-family: var(--font-titoli);
+    font-size: 1.8rem;
+    line-height: 1.2;
+    color: var(--testo);
+    margin-bottom: 0.85rem;
+}
+
+.dati .nota-dato {
+    font-size: 0.75rem;
+    line-height: 1.45;
+    color: var(--testo-secondario);
+}
+
+.sezioni-taglio {
+    padding: 0 var(--spazio-l);
+}
+
+.riga-taglio {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 1.5rem;
+    padding: 2rem 0;
+    border-bottom: 1px solid var(--linea);
+    align-items: start;
+}
+
+.riga-taglio h2 {
+    font-size: 1rem;
+    margin-bottom: 0;
+}
+
+.riga-taglio p + p {
+    margin-top: 1rem;
+}
+
+.card-tema img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    border: 1px solid var(--linea);
+    margin-bottom: 0.75rem;
+}
+
+.senza-foto {
+    width: 100%;
+    height: 210px;
+    background-color: var(--sfondo-evidenza);
+    border: 1px solid var(--bordo);
+    padding: 1.75rem;
+    margin-bottom: 0.75rem;
+    display: flex;
+    align-items: center;
+    color: var(--testo-secondario);
+    font-size: 0.84rem;
+    line-height: 1.45;
+}
+
+.card-tema h3 {
+    font-size: 0.94rem;
+}
+
+.etichette {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+}
+
+.etichette a {
+    display: inline-block;
+    border: 1px solid var(--bordo);
+    padding: 0.45rem 1.05rem;
+    font-size: 0.82rem;
+    color: var(--testo);
+}
+
+.etichette a:hover {
+    border-color: var(--accento);
+    color: var(--accento);
+}
+
+.tutti-link {
+    margin-top: 1.25rem;
+}
+
+.meta-archivio {
+    text-align: right;
+}
+
+.meta-accento {
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--accento);
+    margin-bottom: 0.35rem;
+}
+
+.meta-note {
+    font-size: 0.75rem;
+    color: var(--testo-secondario);
+}
+
+.barra-filtri {
+    padding: 0 var(--spazio-l) 1.5rem;
+}
+
+.barra-filtri .colonna {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid var(--linea);
+}
+
+.filtri-gruppo {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+}
+
+.etichetta-filtro {
+    font-size: 0.82rem;
+    color: var(--testo-secondario);
+    margin-right: 0.25rem;
+}
+
+.filtri {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+}
+
+.filtri a {
+    display: inline-block;
+    padding: 0.35rem 0.9rem;
+    border: 1px solid var(--bordo);
+    font-size: 0.78rem;
+    color: var(--testo);
+}
+
+.filtri a.attivo {
+    background-color: var(--accento);
+    border-color: var(--accento);
+    color: var(--sfondo);
+    font-weight: 700;
+}
+
+.filtri a:hover {
+    border-color: var(--accento);
+}
+
+.ordinamento {
+    font-size: 0.82rem;
+    color: var(--testo-secondario);
+}
+
+.gruppo {
+    padding: 2.5rem var(--spazio-l) 0;
+}
+
+.gruppo .colonna {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    padding-bottom: 2.5rem;
+    border-bottom: 1px solid var(--linea);
+}
+
+.info-gruppo h2 {
+    font-family: var(--font-titoli);
+    font-weight: 400;
+    font-size: 2.5rem;
+    text-transform: none;
+    letter-spacing: 0;
+    line-height: 1.15;
+    margin-bottom: 0.85rem;
+}
+
+.info-gruppo .descrizione-gruppo {
+    font-size: 0.88rem;
+    color: var(--testo-secondario);
+    line-height: 1.55;
+    margin-bottom: 1.75rem;
+    max-width: 280px;
+}
+
+.etichetta-istat {
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--accento);
+    margin-bottom: 0.25rem;
+}
+
+.valore-istat {
+    font-size: 0.82rem;
+    color: var(--testo);
+}
+
+.card-archivio img {
+    width: 100%;
+    height: 216px;
+    object-fit: cover;
+    border: 1px solid var(--linea);
+    margin-bottom: 0.85rem;
+}
+
+.card-archivio .senza-foto {
+    height: 216px;
+    margin-bottom: 0.85rem;
+}
+
+.card-archivio h3 {
+    font-family: var(--font-titoli);
+    font-weight: 400;
+    font-size: 2rem;
+    text-transform: none;
+    letter-spacing: 0;
+    line-height: 1.15;
+    margin-bottom: 0.45rem;
+}
+
+.card-archivio .riepilogo {
+    font-size: 0.84rem;
+    color: var(--testo-secondario);
+    margin-bottom: 0.65rem;
+}
+
+.testata-tabella {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-bottom: 1.25rem;
+}
+
+.testata-tabella h2 {
+    margin-bottom: 0;
+}
+
+.nota-tabella {
+    font-size: 0.75rem;
+    color: var(--testo-secondario);
+}
+
+.tabella-wrap {
+    overflow-x: auto;
+}
+
+.tabella {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 820px;
+}
+
+.tabella thead tr {
+    background-color: var(--sfondo-evidenza);
+    border-top: 2px solid var(--accento);
+}
+
+.tabella th {
+    text-align: left;
+    font-size: 0.7rem;
+    font-weight: 400;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--testo-secondario);
+    padding: 0.85rem 1rem;
+}
+
+.tabella td {
+    padding: 0.85rem 1rem;
+    border-bottom: 1px solid var(--linea);
+    font-size: 0.88rem;
+    vertical-align: middle;
+}
+
+.tabella .cella-isola {
+    font-family: var(--font-titoli);
+    font-size: 1.25rem;
+}
+
+.tabella .cella-isola a:hover {
+    color: var(--accento);
+}
+
+.tabella .secondario {
+    color: var(--testo-secondario);
+}
+
+.tabella .diretto {
+    color: var(--accento);
+    font-weight: 700;
+}
+
+.cella-altezza {
+    display: flex;
+    align-items: center;
+    gap: 0.85rem;
+}
+
+.barra {
+    width: 80px;
+    height: 4px;
+    background-color: rgba(158, 152, 142, 0.35);
+    display: inline-block;
+}
+
+.barra-valore {
+    display: block;
+    height: 100%;
+    background-color: var(--accento);
+}
+
+.barra-stromboli {
+    width: 96%;
+}
+
+.barra-salina {
+    width: 100%;
+}
+
+.barra-favignana {
+    width: 33%;
+}
+
+.barra-marettimo {
+    width: 71%;
+}
+
+.barra-ustica {
+    width: 26%;
+}
+
+.barra-pantelleria {
+    width: 87%;
+}
+
+.fonte-tabella {
+    font-size: 0.75rem;
+    color: var(--testo-secondario);
+    margin-top: 1rem;
+}
+
+.pannello-numeri {
+    background-color: var(--sfondo-evidenza);
+    border: 1px solid var(--linea);
+    border-top: 2px solid var(--accento);
+    padding: 1.75rem 2rem;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
+
+.pannello-numeri .numero {
+    font-family: var(--font-titoli);
+    font-size: 4rem;
+    line-height: 1;
+    color: var(--testo);
+    margin-bottom: 0.5rem;
+}
+
+.pannello-numeri .etichetta-numero {
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.07em;
+    color: var(--testo-secondario);
+    margin-bottom: 0.65rem;
+}
+
+.pannello-numeri .dettaglio-numero {
+    font-size: 0.78rem;
+    line-height: 1.45;
+    color: var(--testo-secondario);
+}
+
+.didascalia-pannello {
+    font-size: 0.78rem;
+    color: var(--testo-secondario);
+    margin-top: 0.65rem;
+}
+
+.criterio-griglia {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+}
+
+.colonna-entra h3 {
+    font-size: 0.75rem;
+    letter-spacing: 0.08em;
+    color: var(--accento);
+    padding-bottom: 0.65rem;
+    border-bottom: 1px solid rgba(214, 152, 113, 0.6);
+    margin-bottom: 0.9rem;
+}
+
+.colonna-fuori h3 {
+    font-size: 0.75rem;
+    letter-spacing: 0.08em;
+    color: var(--testo-secondario);
+    padding-bottom: 0.65rem;
+    border-bottom: 1px solid rgba(158, 152, 142, 0.5);
+    margin-bottom: 0.9rem;
+}
+
+.lista-trattini {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.65rem;
+}
+
+.lista-trattini li {
+    font-size: 0.94rem;
+    line-height: 1.45;
+    padding-left: 1.4rem;
+    position: relative;
+}
+
+.lista-trattini li::before {
+    content: "—";
+    position: absolute;
+    left: 0;
+}
+
+.colonna-entra .lista-trattini li::before {
+    color: var(--accento);
+}
+
+.colonna-fuori .lista-trattini li,
+.colonna-fuori .lista-trattini li::before {
+    color: var(--testo-secondario);
+}
+
+.elenco-fonti {
+    margin-top: 1.5rem;
+    margin-bottom: 2rem;
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 0.75rem 1.5rem;
+}
+
+.elenco-fonti dt {
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: var(--testo);
+}
+
+.elenco-fonti dd {
+    font-size: 0.9rem;
+    color: var(--testo-secondario);
+}
+
+.nota-istat {
+    background-color: var(--sfondo-evidenza);
+    border: 1px solid var(--linea);
+    border-left: 4px solid var(--accento);
+    padding: 1.35rem 1.5rem;
+}
+
+.nota-istat h3 {
+    font-size: 0.75rem;
+    letter-spacing: 0.08em;
+    color: var(--accento);
+    margin-bottom: 0.65rem;
+}
+
+.nota-istat p {
+    font-size: 0.9rem;
+    line-height: 1.55;
+    color: var(--testo);
+}
+
+footer {
+    background-color: var(--sfondo-evidenza);
+    border-top: 1px solid var(--linea);
+    padding: 1.75rem var(--spazio-l) 2.25rem;
+    margin-top: 2rem;
+}
+
+.footer-testa {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1.25rem 2.25rem;
+    margin-bottom: 1.25rem;
+}
+
+.footer-testa .nome-sito {
+    font-size: 0.82rem;
+}
+
+.footer-link {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+
+.footer-link a {
+    font-size: 0.82rem;
+    color: var(--accento);
+}
+
+.footer-link a:hover {
+    text-decoration: underline;
+}
+
+.footer-percorsi {
+    font-size: 0.82rem;
+    color: var(--testo-secondario);
+}
+
+.footer-percorsi a:hover {
+    color: var(--testo);
+}
+
+.footer-note {
+    font-size: 0.75rem;
+    line-height: 1.65;
+    color: var(--testo-secondario);
+}
+
+@media (max-width: 960px) {
+    h1 {
+        font-size: 3rem;
+    }
+
+    .primario-griglia,
+    .griglia-tema,
+    .due-colonne,
+    .riga-taglio,
+    .gruppo .colonna {
+        grid-template-columns: 1fr;
+    }
+
+    .griglia-tre {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .dati {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .riga-apertura {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .meta-archivio {
+        text-align: left;
+    }
+
+    .pannello-numeri {
+        grid-template-columns: 1fr;
+    }
+
+    .criterio-griglia {
+        grid-template-columns: 1fr;
+    }
+
+    .elenco-fonti {
+        grid-template-columns: 1fr;
+        gap: 0.25rem;
+    }
+
+    .elenco-fonti dd {
+        margin-bottom: 0.85rem;
+    }
+}
+
+@media (max-width: 640px) {
+    header,
+    section,
+    .primario,
+    .in-breve,
+    .sezioni-taglio,
+    .barra-filtri,
+    .gruppo,
+    footer {
+        padding-left: 1.25rem;
+        padding-right: 1.25rem;
+    }
+
+    header .colonna {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.85rem;
+    }
+
+    header nav ul {
+        gap: 1.25rem;
+        flex-wrap: wrap;
+    }
+
+    h1 {
+        font-size: 2.35rem;
+    }
+
+    .apertura {
+        font-size: 1rem;
+    }
+
+    .griglia-tre,
+    .dati,
+    .dati-tre {
+        grid-template-columns: 1fr;
+    }
+
+    .foto-primaria img,
+    .senza-foto-grande {
+        height: 240px;
+    }
+
+    .tema-paesaggi img,
+    .card-isola img,
+    .card-tema img,
+    .card-archivio img,
+    .senza-foto {
+        height: 185px;
+    }
+}
